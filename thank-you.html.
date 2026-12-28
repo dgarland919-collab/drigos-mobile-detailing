@@ -1,0 +1,16 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Booking Request Received</title>
+</head>
+<body style="background:#101014;color:white;text-align:center;font-family:Arial;padding:60px 20px">
+<h1 style="color:#ed202d">Thank You!</h1>
+<p>Drigo's Mobile Detailing has received your request.</p>
+<p>We will contact you to confirm your appointment.</p>
+<p>Your appointment is not confirmed yet.</p>
+<a href="/" style="color:white">Return to Homepage</a>
+</body>
+</html>
